@@ -23,14 +23,14 @@ graph TD
     H[Django Admin Hub] -->|Manage Subjects| F
 ```
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 *   **AI/CV**: DeepFace, OpenCV, TensorFlow
 *   **Database**: ChromaDB (Vector Store), SQLite (Metadata)
 *   **Backend**: Django, Django Rest Framework
 *   **Frontend**: HTML5/CSS3
 
-## 🚦 Getting Started
+##  Getting Started
 
 ### 1. Installation
 Clone the repository and install the dependencies:
@@ -58,5 +58,5 @@ Then, launch the Real-time Recognition HUD from the web dashboard or manually:
 python recognize.py
 ```
 
-## 📜 License
+##  License
 This project is licensed under the MIT License - see the LICENSE file for details.
