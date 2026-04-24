@@ -1,8 +1,8 @@
-# FaceRec: Sentinel Biometric HUD 🦾
+# FaceRec: Sentinel Biometric HUD 
 
 FaceRec is a high-performance, real-time facial recognition platform built with a futuristic Cyberpunk HUD aesthetic. It bridges state-of-the-art Deep Learning with a robust Web-based management architecture.
 
-## 🚀 Features
+##  Features
 
 *   **Deep Learning Pipeline**: Utilizes the **Facenet512** architecture for high-accuracy biometric feature extraction.
 *   **Vector Search Engine**: Powered by **ChromaDB** for sub-millisecond similarity searches across high-dimensional embeddings.
@@ -10,7 +10,7 @@ FaceRec is a high-performance, real-time facial recognition platform built with 
 *   **Sentinel Real-time HUD**: A custom **OpenCV** interface featuring multi-subject centroid tracking and futuristic UI overlays.
 *   **Privacy First**: All processing and data storage (ChromaDB + SQLite) occur locally for maximum security.
 
-## 🏗️ Architecture
+##  Architecture
 
 ```mermaid
 graph TD
