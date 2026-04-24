@@ -1,6 +1,6 @@
 # FaceRec: Sentinel Biometric HUD 
 
-FaceRec is a high-performance, real-time facial recognition platform built with a futuristic HUD aesthetic. It bridges state-of-the-art Deep Learning with a robust Web-based management architecture.
+FaceRec is a high-performance, real-time facial recognition platform built with a futuristic HUD aesthetic. It bridges Deep Learning with a Web-based management architecture utilizing the DeepFace and FaceNet512 packages.
 
 ##  Features
 
