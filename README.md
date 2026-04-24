@@ -19,7 +19,7 @@ graph TD
     C --> D[512-D Embeddings]
     D --> E{ChromaDB Vector Store}
     E -->|ID Match| F[FaceRec REST API]
-    F -->|Metadata| G[Cyberpunk HUD Overlay]
+    F -->|Metadata| G[HUD Overlay]
     H[Django Admin Hub] -->|Manage Subjects| F
 ```
 
@@ -28,7 +28,7 @@ graph TD
 *   **AI/CV**: DeepFace, OpenCV, TensorFlow
 *   **Database**: ChromaDB (Vector Store), SQLite (Metadata)
 *   **Backend**: Django, Django Rest Framework
-*   **Frontend**: HTML5/CSS3 (Cyberpunk HUD Aesthetic)
+*   **Frontend**: HTML5/CSS3
 
 ## 🚦 Getting Started
 
