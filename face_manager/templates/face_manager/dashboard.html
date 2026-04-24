@@ -1,0 +1,31 @@
+{% extends 'face_manager/base.html' %}
+
+{% block content %}
+<div class="grid">
+    {% for person in people %}
+    <div class="card">
+        <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 20px;">
+            <h3 class="card-title" style="margin: 0; color: white;">{{ person.name }}</h3>
+            <span style="font-family: 'Rajdhani', sans-serif; font-size: 0.8rem; color: var(--neon-blue);">#{{person.id|add:"100" }}</span>
+        </div>
+
+        <p style="margin: 5px 0;"><span
+                style="color: var(--neon-pink); font-family: 'Rajdhani', sans-serif; font-size: 0.8rem;">AGE:</span> {{person.age }}</p>
+        <p style="font-size: 0.9rem; color: var(--text-dim); margin-bottom: 25px;">{{ person.fun_fact }}</p>
+
+        <form action="{% url 'delete_person' person.id %}" method="POST"
+            style="border-top: 1px solid rgba(255,255,255,0.05); padding-top: 15px;">
+            {% csrf_token %}
+            <button type="submit"
+                style="background: transparent; border: none; color: #ff0000; cursor: pointer; font-family: 'Rajdhani', sans-serif; font-size: 1rem; letter-spacing: 1px; transition: 0.3s;" onmouseover="this.style.color='var(--neon-pink)'" onmouseout="this.style.color='#ff0000'">DELETE_RECORD</button>
+        </form>
+    </div>
+    {% empty %}
+    <div class="card" style="grid-column: 1 / -1; text-align: center; border-style: dashed;">
+        <h3 class="card-title" style="color: var(--text-dim);">MANIFEST_EMPTY</h3>
+        <p style="color: #555;">No biometric records currently active in the system.</p>
+        <a href="{% url 'enroll' %}" class="btn" style="margin-top: 20px;">ENROLL_SUBJECT</a>
+    </div>
+    {% endfor %}
+</div>
+{% endblock %}

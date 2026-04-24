@@ -1,0 +1,39 @@
+{% extends 'face_manager/base.html' %}
+
+{% block content %}
+<div class="card" style="border-left: 5px solid var(--neon-blue); padding: 50px;">
+    <h2 class="card-title" style="font-size: 2rem; color: white;">Face ID Recognition</h2>
+    <p style="color: var(--text-dim); font-size: 1.1rem; max-width: 800px;">
+        High-performance biometric recognition system powered by Facenet512. Securely analyze, enroll, and identify subjects using local vector-space intelligence.
+    </p>
+    <div style="margin-top: 30px;">
+        <a href="{% url 'dashboard' %}" class="btn">View Manifest</a>
+        <a href="{% url 'enroll' %}" class="btn btn-pink" style="margin-left: 20px;">Enroll New Subject</a>
+    </div>
+</div>
+
+<div class="grid">
+    <div class="card">
+        <h3 class="card-title" style="font-size: 0.9rem; color: var(--neon-blue);">01 / Recognition</h3>
+        <p style="font-size: 0.9rem; color: var(--text-dim);">
+            Deep Learning feature extraction using the Facenet512 CNN for robust identity resolution.
+        </p>
+    </div>
+    <div class="card">
+        <h3 class="card-title" style="font-size: 0.9rem; color: var(--neon-blue);">02 / Vector DB</h3>
+        <p style="font-size: 0.9rem; color: var(--text-dim);">
+            ChromaDB persistent storage for optimized high-dimensional similarity search and retrieval.
+        </p>
+    </div>
+    <div class="card" style="border-left-color: var(--neon-pink);">
+        <h3 class="card-title" style="font-size: 0.9rem; color: var(--neon-pink);">03 / API Layer</h3>
+        <p style="font-size: 0.9rem; color: var(--text-dim);">
+            RESTful API architecture using Django Rest Framework for cross-system data integration.
+        </p>
+    </div>
+</div>
+
+<div style="text-align: center; margin-top: 40px; font-family: 'Rajdhani', sans-serif; letter-spacing: 2px;">
+    <p style="color: var(--text-dim);">DATABASE_STATUS: <span style="color: var(--neon-blue);">{{ stats.total_subjects }} SIGNATURES_RECORDED</span></p>
+</div>
+{% endblock %}

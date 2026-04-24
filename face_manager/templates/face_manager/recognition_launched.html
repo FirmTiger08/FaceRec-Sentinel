@@ -1,0 +1,23 @@
+{% extends 'face_manager/base.html' %}
+
+{% block content %}
+<div class="card" style="text-align: center; padding: 60px 40px; border-left-width: 1px; border-top: 3px solid var(--neon-blue);">
+    <div style="margin-bottom: 30px;">
+        <span style="display: inline-block; width: 12px; height: 12px; background: var(--neon-blue); border-radius: 50%; box-shadow: 0 0 15px var(--neon-blue);"></span>
+    </div>
+    
+    <h2 class="card-title" style="font-size: 1.5rem; color: white; margin-bottom: 20px;">SENTINEL_HUD_ACTIVE</h2>
+    
+    <p style="color: var(--text-dim); font-size: 1rem; margin-bottom: 40px;">
+        The Real-time Recognition Interface has been initialized in a separate high-performance terminal. You may now return to the command dashboard.
+    </p>
+
+    <div style="background: rgba(0,0,0,0.2); padding: 20px; border: 1px solid rgba(0, 243, 255, 0.1); margin-bottom: 40px; font-family: 'Rajdhani', sans-serif; font-size: 0.8rem; color: var(--neon-blue); text-align: left; letter-spacing: 1px;">
+        > ENGINE_STATUS: OPERATIONAL<br>
+        > DATA_STREAM: CONNECTED<br>
+        > INTERFACE: RENDERED
+    </div>
+
+    <a href="{% url 'home' %}" class="btn" style="text-decoration: none;">RETURN_TO_COMMAND</a>
+</div>
+{% endblock %}

@@ -1,0 +1,8 @@
+Django>=5.0
+djangorestframework
+deepface
+chromadb
+opencv-python
+requests
+numpy
+tf-keras
